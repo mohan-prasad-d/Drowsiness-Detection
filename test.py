@@ -22,7 +22,7 @@ def eyeAspectRatio(eye):
 count = 0
 earThresh = 0.3 # கண் மூடியுள்ளதா என அறியும் Threshold அளவு
 earFrames = 48  # தொடர்ந்து எத்தனை பிரேம்கள் கண் மூடி இருக்க வேண்டும் (அலாரத்திற்கு)
-shapePredictor = "/model/shape_predictor_68_face_landmarks.dat"
+shapePredictor = "/model/shape_predictor_68_face_landmarks.dat"  # dlib மாடல் கோப்பின் பாதை
 
 # கேமரா மற்றும் dlib மாடல்களை தயார் செய்தல்
 cam = cv2.VideoCapture(0)
@@ -69,7 +69,7 @@ while True:
                 cv2.putText(frame, "DROWSINESS ALERT!", (10, 30),
                             cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 255), 2)
                 # விண்டோஸ் சிஸ்டமில் அலாரம் சத்தம் எழுப்ப
-                playsound('alarm.wav')
+                playsound('/model/alarm.wav')
         else:
             count = 0
             
