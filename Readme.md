@@ -12,7 +12,7 @@ This is an AI project that monitors a driver's face using a camera and alerts th
 
 Before running the code, make sure your project folder is organized as shown below. Crucially, you must create a new folder named **`model`** and place your downloaded files inside it.
 
-modeldownload link
+model download link
 https://huggingface.co/spaces/asdasdasdasd/Face-forgery-detection/resolve/ccfc24642e0210d4d885bc7b3dbc9a68ed948ad6/shape_predictor_68_face_landmarks.dat
 
 ```text
